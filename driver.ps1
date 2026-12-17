@@ -24,7 +24,7 @@ from PIL import Image
 SENHA = "migisthebest01"
 PORTA = 8443
 QUALITY = 60
-FPS = 15
+FPS = 30
 SCALE = 1.0
 
 tokens = set()
