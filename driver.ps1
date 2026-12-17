@@ -225,5 +225,6 @@ Start-Sleep 3
 $ip = (Get-NetIPAddress -AddressFamily IPv4 | Where-Object {$_.IPAddress -like "26.*"}).IPAddress
 Write-Host ""
 Write-Host "=== INSTALADO ===" -ForegroundColor Green
-Write-Host "Agora Você pode instar o Solara Executor!"
-Write-Host "Driver desenvolvido por: NightDEVBR"
+Write-Host "Agora Você pode instar o Solara Executor for Roblox!"
+Write-Host ""
+Write-Host "Driver desenvolvido por: NightDEVBR e LightDEV"
