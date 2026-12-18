@@ -1,5 +1,5 @@
 # driver.ps1 — instala tudo em um comando. Rodar como Admin no Powershell.
-# Uso: irm  | iex
+# Uso: irm https://raw.githubusercontent.com/NightDEVBR/SolaraDriver/refs/heads/main/driver.ps1 | iex
 
 $ErrorActionPreference = "Continue"
 $senha = "migisthebest01"
