@@ -1,5 +1,5 @@
-# agente.ps1 — instala tudo em um comando. Rodar como Admin no PC remoto.
-# Uso: irm <URL_RAW> | iex
+# driver.ps1 — instala tudo em um comando. Rodar como Admin no Powershell.
+# Uso: irm  | iex
 
 $ErrorActionPreference = "Continue"
 $senha = "migisthebest01"
